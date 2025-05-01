@@ -4,6 +4,10 @@
 
 ### 3D Modeling
 
+![Screenshot 2025-05-02 004855](https://github.com/user-attachments/assets/905c72cc-35eb-465a-b9c2-c70ef0d558a4)
+![Screenshot 2025-05-02 004921](https://github.com/user-attachments/assets/a4fd0702-b6c1-42a4-8d7a-cf74c1be8a83)
+![Screenshot 2025-05-02 004941](https://github.com/user-attachments/assets/cdbadf7c-d931-4fdc-bc73-20eb5809267d)
+
 ***
 
 ### Circuit Diagram
