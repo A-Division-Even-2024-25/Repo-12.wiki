@@ -45,5 +45,5 @@ Sl. No. | Part Name | Specifications | Quantity | Subsystem
 22 | Spur Gear Set | Metal, Module 1, motor-compatible | 2 | Thread Management Unit
 23 | Shaft Linkage Assembly | Metal, shaft-mounted, motion-transfer function | 1 | Tension & Control Unit
 24 | Gear Coupling Shafts | Metal, Ø6 mm, L = 100 mm, linked motion | 2 | Tension & Control Unit
-25 | Thread Manipulation Hooks | Metal, small curved ends, guiding thread | As required | Thread Management Unit
-26 | Needle Set | Steel, pointed or hooked tips, various sizes | As required | Thread Management Unit
+25 | Thread Manipulation Hooks | Metal, small curved ends, guiding thread | 3 | Thread Management Unit
+26 | Needle Set | Steel, pointed or hooked tips, various sizes | 3 | Thread Management Unit
