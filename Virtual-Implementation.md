@@ -28,7 +28,7 @@ Sl. No. | Part Name | Specifications | Quantity | Subsystem
 5 | Thread Spool Holder | Vertical metal rod with rotating base | 2 | Thread Management Unit
 6 | Bobbin Winder Shaft | Ø6 mm steel rod, L = 100 mm | 1 | Thread Management Unit
 7 | Bearings | Ball bearings for shaft rotation | 2 | Thread Management Unit
-8 | Electric Motor | Johnson DC Motor, 12V, 60 RPM | 1 | Tension & Control Unit
+8 | Electric Motor | DC Motor, 12V, 60 RPM | 1 | Tension & Control Unit
 9 | Motor Mount Bracket | Aluminum, L-bracket with screw slots | 1 | Tension & Control Unit
 10 | Tension Adjustment Pulley | Spring-loaded, metal, Ø25 mm | 2 | Tension & Control Unit
 11 | Start/Stop Switch | Toggle or push button, rated 12V | 1 | Tension & Control Unit
@@ -37,4 +37,4 @@ Sl. No. | Part Name | Specifications | Quantity | Subsystem
 14 | Gear Coupling Shafts | Metal, Ø6 mm, L = 100 mm, linked motion | 2 | Tension & Control Unit
 15 | Thread Lubrication Pad | Felt/sponge material, oil-absorbent | 1 | Finishing & Maintenance Unit
 16 | Thread Cutting Blade | Steel blade, spring-actuated or manual | 1 | Finishing & Maintenance Unit
-17 | Latched Needles | Metal, small curved ends, guiding thread | 3 | Thread Management Unit
+17 | Latched Needles | Metal, small-curved ends, guiding thread | 3 | Thread Management Unit
