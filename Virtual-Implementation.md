@@ -33,17 +33,23 @@ Sl. No. | Part Name | Specifications | Quantity
 4 | 13_Teeth_Gear | Acrylic Sheet, A=260.215 mm^2 | 3 
 5 | Bevel Gear | 3D print, A=679.783 mm^2 | 3 
 6 | Pulley | 3D print, A=176.715 mm^2 | 4 
-7 | Gear Mount | 3D print, A=1098.664 mm^2 | 2  
-8 | Shaft Support | 3D print, A=1200.240 mm^2 | 1 
-9 | Thread Disk | Acrylic Sheet, A=7147.123 mm^2 | 1 
-10 | Thread Cone | Nylon Rod, A=3072.102 mm^2 | 2 
-11 | Gear Holder | Acrylic Sheet, A=2235.907 mm^2 | 1 
-12 | Thread Through Disk | Acrylic Sheet, A=943.295 mm^2 | 4
-13 | Side Bar | Acrylic Sheet, A=2064.980 mm^2 | 2 
-14 | Side Plates | Acrylic Sheet, A=11431.780 mm^2 | 2
-15 | Travelling Link | 3D print, A=544.427 | 4 
-16 | Needle Holder| 3D print, A=87.820 mm^2 | 4
-17 | Needle Slider | 3D print, L=90.000 mm | 1 
-18 | Shafts | Aluminum Rod, Ø=6 mm | 3 
-19 | Latched Needles | Metal, small-curved ends, guiding thread | 4 
-20 | Electric Motor | DC Motor, 12V, 60 RPM | 1
+7 | Gear Plate | Acrylic Sheet, A=12691.350 mm^2 | 1 
+8 | Upper Plate | Acrylic Sheet, A=8151.646 mm^2 | 1 
+9 | Gear Mount | 3D print, A=1098.664 mm^2 | 2  
+10 | Shaft Support | 3D print, A=1200.240 mm^2 | 1 
+11 | Thread Disk | Acrylic Sheet, A=7147.123 mm^2 | 1 
+12 | Thread Cone | Nylon Rod, A=3072.102 mm^2 | 2 
+13 | Gear Holder | Acrylic Sheet, A=2235.907 mm^2 | 1 
+14 | Thread Through Disk | Acrylic Sheet, A=943.295 mm^2 | 4
+15 | Side Bar | Acrylic Sheet, A=2064.980 mm^2 | 2 
+16 | Side Plates | Acrylic Sheet, A=11431.780 mm^2 | 2
+17 | Travelling Link | 3D print, A=544.427 mm^2 | 4 
+18 | Needle Holder| 3D print, A=87.820 mm^2 | 4
+19 | Needle Slider | 3D print, L=90.000 mm | 1 
+20 | Shafts | Aluminum Rod, Ø=6 mm | 3 
+21 | Latched Needles | Metal, small-curved ends, guiding thread | 4 
+22 | Electric Motor | DC Motor, 12V, 60 RPM | 1
+23 | Screws | Ø=3 mm, Ø=5 mm | As required 
+24 | Bearing | Stainless Steel, 10*22*6 mm | 4
+25 | Pulley |  | 4
+26 | Pulley Holder | Acrylic Sheet, A=2068.925 mm2 | 2
