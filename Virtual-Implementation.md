@@ -1,5 +1,7 @@
 ### 2D Sketches
-![Screenshot 2025-06-13 233557](https://github.com/user-attachments/assets/6f7e346b-59af-4a9e-9938-8c89a860604d)
+![WhatsApp Image 2025-06-14 at 00 42 01_42c9c046](https://github.com/user-attachments/assets/940d5f29-b9f2-40dc-981b-7d4c9b6c779a)
+![WhatsApp Image 2025-06-14 at 00 42 28_6a637cda](https://github.com/user-attachments/assets/91829231-5f8f-4c5b-a7fa-ae2125e713d5)
+
 
 ***
 
@@ -8,12 +10,21 @@
 ![Screenshot 2025-05-02 004855](https://github.com/user-attachments/assets/905c72cc-35eb-465a-b9c2-c70ef0d558a4)
 ![Screenshot 2025-05-02 004921](https://github.com/user-attachments/assets/a4fd0702-b6c1-42a4-8d7a-cf74c1be8a83)
 ![Screenshot 2025-05-02 004941](https://github.com/user-attachments/assets/cdbadf7c-d931-4fdc-bc73-20eb5809267d)
+![Screenshot 2025-06-14 075934](https://github.com/user-attachments/assets/b8b19808-6db8-4359-8dca-1dd2295b4523)
+![Screenshot 2025-06-14 075945](https://github.com/user-attachments/assets/3e60b601-6270-4575-8073-9a7ea23d2b56)
+![Screenshot 2025-06-14 075954](https://github.com/user-attachments/assets/91fb2efc-d618-41b0-a1e6-a8a7e04c63a5)
+![Screenshot 2025-06-14 080008](https://github.com/user-attachments/assets/616b1305-2c63-49ff-9cce-07ddf534d4b7)
+![Screenshot 2025-06-14 080033](https://github.com/user-attachments/assets/4e466315-5a71-4dc6-bb84-effa98967976)
+![Screenshot 2025-06-14 080040](https://github.com/user-attachments/assets/b6bb83b6-8fdf-43f7-8310-a6733427f03e)
+![Screenshot 2025-06-14 080053](https://github.com/user-attachments/assets/b383173b-0d17-426b-9e46-37353b7c8325)
+![Screenshot 2025-06-14 080104](https://github.com/user-attachments/assets/a3563948-4f2b-4f26-9abb-55a614d32f59)
+![Screenshot 2025-06-14 080115](https://github.com/user-attachments/assets/3581b048-4d6a-4496-9ca4-983c016a2b9e)
+![Screenshot 2025-06-14 080123](https://github.com/user-attachments/assets/11a10005-21ba-48d2-99f4-539ca407b56b)
+![Screenshot 2025-06-14 080133](https://github.com/user-attachments/assets/ab0803dd-db1c-466c-b127-5c4a1a74c355)
+
 
 ***
 
-### Circuit Diagram
-
-***
 
 ### Mechanism
 ![images](https://github.com/user-attachments/assets/38834a1b-c591-42bd-9c12-c14984ba48f2)
@@ -21,6 +32,7 @@
 ***
 
 ### Flow Chart
+![WhatsApp Image 2025-06-14 at 00 42 01_42c9c046](https://github.com/user-attachments/assets/7c024eec-ec93-49c0-8b2e-347927dc5c11)
 
 ***
 
