@@ -33,7 +33,6 @@
 ***
 
 ### Flow Chart
-![WhatsApp Image 2025-06-14 at 00 42 01_42c9c046](https://github.com/user-attachments/assets/7c024eec-ec93-49c0-8b2e-347927dc5c11)
 
 ***
 
