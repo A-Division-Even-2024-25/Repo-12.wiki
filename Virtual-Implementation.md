@@ -63,8 +63,5 @@ Sl. No. | Part Name | Specifications | Quantity
 22 | Electric Motor | DC Motor, 12V, 60 RPM | 1
 23 | Screws | Ø=3 mm, Ø=5 mm | As required 
 24 | Bearing | Stainless Steel, 10*22*6 mm | 4
-25 | Pulley |  | 4
+25 | Pulley | Stainless Steel  | 4
 26 | Pulley Holder | Acrylic Sheet, A=2068.925 mm2 | 2
-
-## EMBODIED ENERGY
-![Extended_Parts_Table_Image](https://github.com/user-attachments/assets/9f076a2b-0d10-4e5d-be8c-4590ce4abd6e)
